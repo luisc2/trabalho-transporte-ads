@@ -40,3 +40,14 @@ Para que a prova seja validada, a entrega deve seguir **rigorosamente** os crit�
 3. Cole o **Link do seu vídeo de defesa** (pode ser YouTube não listado, Google Drive com permissão de leitura, Loom, etc.) junto com a entrega do link do repositório.
 
 Boa sorte e bom código!
+
+##  Como Começar (Setup Inicial)
+
+Para iniciar sua prova, siga exatamente estes passos:
+
+1. **Crie o seu repositório:** Suba até o topo desta página (no repositório original do professor: `https://github.com/luisc2/trabalho-transporte-ads`) e clique no botão verde **`Use this template`** -> **`Create a new repository`**.
+2. Dê um nome ao seu repositório (ex: `prova-transporte-SeuNome`) e clique em **Create**.
+3. **Faça o Clone:** Agora, na página do *seu* novo repositório, clique no botão verde **`<> Code`**, copie o link HTTPS gerado e vá para o terminal do seu computador.
+4. Digite o comando de clone colando o *seu* link:
+   ```bash
+   git clone [https://github.com/SEU_USUARIO/SEU_REPOSITORIO.git](https://github.com/SEU_USUARIO/SEU_REPOSITORIO.git)
